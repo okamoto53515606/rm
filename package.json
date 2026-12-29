@@ -1,7 +1,7 @@
 {
   "name": "rm",
   "private": true,
-  "version": "1.1.11",
+  "version": "1.1.12",
   "type": "module",
   "description": "写真の顔と、スクリーンショットの API キー・パスワードをブラウザ内で隠すツール（ナンバープレートにも対応）",
   "license": "MIT",
